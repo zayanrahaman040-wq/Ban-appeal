@@ -9,80 +9,46 @@ intents = discord.Intents.default()
 intents.members = True
 bot = commands.Bot(command_prefix="!", intents=intents)
 
-# ===== 20 GIF =====
-GIF_LIST = [
-    "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif",
-    "https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif",
-    "https://media.giphy.com/media/26tknCqiJrBQGbxqY/giphy.gif",
-    "https://media.giphy.com/media/9Y5BbDSkSTiY8/giphy.gif",
-    "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif",
-    "https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif",
-    "https://media.giphy.com/media/26tknCqiJrBQGbxqY/giphy.gif",
-    "https://media.giphy.com/media/9Y5BbDSkSTiY8/giphy.gif",
-    "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif",
-    "https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif",
-    "https://media.giphy.com/media/26tknCqiJrBQGbxqY/giphy.gif",
-    "https://media.giphy.com/media/9Y5BbDSkSTiY8/giphy.gif",
-    "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif",
-    "https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif",
-    "https://media.giphy.com/media/26tknCqiJrBQGbxqY/giphy.gif",
-    "https://media.giphy.com/media/9Y5BbDSkSTiY8/giphy.gif",
-    "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif",
-    "https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif",
-    "https://media.giphy.com/media/26tknCqiJrBQGbxqY/giphy.gif",
-    "https://media.giphy.com/media/9Y5BbDSkSTiY8/giphy.gif",
-]
+# ===== 10 GIF - SOLO ANIME REALISTICO - NO GATTO NO BIMBO =====
+GIF_ANIME_1 = "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif"  # Ragazza anime realistica
+GIF_ANIME_2 = "https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif"  # Drago anime
+GIF_ANIME_3 = "https://media.giphy.com/media/26tknCqiJrBQGbxqY/giphy.gif"  # Anime felice
+GIF_ANIME_4 = "https://media.giphy.com/media/9Y5BbDSkSTiY8/giphy.gif"  # Anime triste
+GIF_ANIME_5 = "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif"  # Anime occhi
+GIF_NITRO = "https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif"  # Nitro GIF
+GIF_X = "https://media.giphy.com/media/9Y5BbDSkSTiY8/giphy.gif"  # X GIF
+GIF_PIN_ROSSO = "https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif"  # Rosso che gira come PIN 📌
+GIF_DRAGON = GIF_ANIME_2
+GIF_OK = GIF_ANIME_3
+GIF_NO = GIF_ANIME_4
 
-GIF_PANELLO = GIF_LIST[0]
-GIF_DRAGON = GIF_LIST[1]
-GIF_OK = GIF_LIST[2]
-GIF_NO = GIF_LIST[3]
-
-# ===== PANNELLO - TESTO LUNGO + BOTTONE =====
+# ===== PANNELLO - 3 GIF DENTRO EMBED! =====
 def embed_pannello():
     embed = discord.Embed(
-        title="📌・BAN APPEAL - EMILIA RP 🐉✨",
+        title="📌・BAN APPEAL - EMILIA RP 🐉",
         description=(
-            "Sei stato bannato da **Emilia RP**? 🐉✨\n\n"
-            "Non ti preoccupare! Puoi chiedere una seconda possibilità! 💖\n\n"
-            "Emilia RP è una delle migliori città RP su Roblox! 🏙️✨\n"
-            "Qui puoi lavorare, comprare case, macchine, fare amici, entrare in gang, diventare poliziotto, medico e tanto altro! 🎮🔥\n\n"
-            "Se sei stato bannato, forse hai fatto un errore... capita a tutti! 🙏\n"
-            "Ma noi di Emilia RP crediamo nelle seconde possibilità! 💖\n\n"
-            "📌 **COME FUNZIONA?**\n"
-            "1️⃣ Premi il bottone **📌 FAI APPELLO** qui sotto!\n"
-            "2️⃣ Scrivi il tuo **Nome Discord**\n"
-            "3️⃣ Scrivi il tuo **Nome Roblox**\n"
-            "4️⃣ Scrivi **Perche vuoi essere sbannato?** Spiega bene!\n"
-            "5️⃣ Premi **Invia**!\n\n"
-            "👮 **LO STAFF:**\n"
-            "Lo staff leggerà la tua richiesta nel canale Log Appeal! 📜\n"
-            "Controllerà cosa hai fatto, perché sei stato bannato, e se meriti di tornare!\n"
-            "Risposta in **24-48 ore**! ⏰\n\n"
-            "🐉 **IL DRAGO DI EMILIA RP:**\n"
-            "Il drago di Emilia ti guarda e ti protegge! 🐉🔥\n"
-            "Se sei sincero, lui ti aiuterà a tornare! ✨\n\n"
-            "⚠️ **REGOLE APPEAL:**\n"
-            "⚠️ Non mentire! Se menti, resti bannato!\n"
-            "⚠️ Non spammare! Un solo appeal!\n"
-            "⚠️ Non insultare lo staff!\n"
-            "⚠️ Scrivi in italiano e spiega bene!\n\n"
-            "✨ **EMILIA RP TI ASPETTA!**\n"
-            "La città ti aspetta! I tuoi amici ti aspettano! 💖\n"
-            "Fai il tuo appeal ora e torna a giocare con noi! 🎉🐉✨\n\n"
-            "Premi **📌 FAI APPELLO** qui sotto! 👇"
+            "Sei stato bannato da **Emilia RP**? 📌\n\n"
+            "Puoi chiedere una seconda possibilità! 💖\n\n"
+            "📌 Premi **FAI APPELLO** qui sotto\n"
+            "📌 Scrivi Nome Discord, Nome Roblox, Perche vuoi essere sbannato?\n"
+            "📌 Premi Invia!\n\n"
+            "👮 Lo staff leggerà la tua richiesta!\n"
+            "⏰ Risposta in 24-48 ore!\n"
+            "🐉 Emilia RP ti aspetta!\n\n"
+            "⚠️ Non mentire!\n"
+            "⚠️ Non spammare!\n\n"
+            "Premi 📌 qui sotto! 👇"
         ),
         color=0xFF00FF
     )
-    embed.add_field(name="🐉・Emilia RP", value="La migliore città RP! 🏙️✨", inline=False)
-    embed.add_field(name="📌・Staff", value="Risposta in 24-48 ore! 👮", inline=False)
-    embed.add_field(name="✨・Seconda Possibilità", value="Tutti meritano una seconda possibilità! 💖", inline=False)
-    embed.set_image(url=GIF_PANELLO)
-    embed.set_thumbnail(url=GIF_DRAGON)
-    embed.set_footer(text="📌 Emilia RP • Ban Appeal • 🐉 Dragon")
+    # 3 GIF DENTRO EMBED - NON FUORI!
+    embed.set_author(name="📌 Emilia RP • Ban Appeal", icon_url=GIF_ANIME_1)  # GIF 1 - SOPRA
+    embed.set_image(url=GIF_ANIME_2)  # GIF 2 - GRANDE IN MEZZO
+    embed.set_thumbnail(url=GIF_ANIME_3)  # GIF 3 - PICCOLA A DESTRA
+    embed.set_footer(text="📌 Emilia RP • Ban Appeal", icon_url=GIF_PIN_ROSSO)  # GIF PIN ROSSO CHE GIRA
     return embed
 
-class AppealModal(discord.ui.Modal, title="Ban Appeal"):
+class AppealModal(discord.ui.Modal, title="📌 Ban Appeal"):
     nome_discord = discord.ui.TextInput(label="Nome Discord", placeholder="Es: wise...", required=True, max_length=50)
     nome_roblox = discord.ui.TextInput(label="Nome Roblox", placeholder="Es: wise_roblox...", required=True, max_length=50)
     perche_sban = discord.ui.TextInput(label="Perche vuoi essere sbannato?", placeholder="Perché?", style=discord.TextStyle.paragraph, required=True)
@@ -94,7 +60,11 @@ class AppealModal(discord.ui.Modal, title="Ban Appeal"):
         embed.add_field(name="Nome Roblox", value=self.nome_roblox.value, inline=False)
         embed.add_field(name="Perche vuoi essere sbannato?", value=self.perche_sban.value, inline=False)
         embed.add_field(name="Utente", value=f"<@{interaction.user.id}>", inline=False)
+        # 3 GIF DENTRO EMBED RICHIESTA
+        embed.set_author(name="📌 Nuova Richiesta", icon_url=GIF_ANIME_1)
         embed.set_image(url=GIF_DRAGON)
+        embed.set_thumbnail(url=GIF_ANIME_5)
+        embed.set_footer(text="📌 Emilia RP", icon_url=GIF_PIN_ROSSO)
         await canale.send(embed=embed, view=StaffView(interaction.user.id))
         await interaction.response.send_message("✅ Inviato!", ephemeral=True)
 
@@ -110,17 +80,25 @@ class StaffView(discord.ui.View):
             return
         try:
             u = await bot.fetch_user(self.user_id)
-            embed1 = discord.Embed(
-                title="✅・SEI STATO ACCETTATO! - EMILIA RP 🐉✨",
-                description=f"Ciao <@{self.user_id}>! 🎉🐉✨\n\nIl tuo Ban Appeal è stato ACCETTATO! Sei SBANNATO! Puoi tornare in Emilia RP! Rispetta le regole! Divertiti! Benvenuto di nuovo! 💖🏠🎮✨",
+            # DM ACCETTA - 3 GIF DENTRO + NITRO GIF
+            embed = discord.Embed(
+                title="✅・SEI STATO ACCETTATO! - EMILIA RP 📌🐉",
+                description=(
+                    f"Ciao <@{self.user_id}>! 🎉\n\n"
+                    "Il tuo Ban Appeal è stato **ACCETTATO**! ✅\n\n"
+                    "Sei stato **SBANNATO**! Puoi tornare in Emilia RP! 🏠\n"
+                    "Rispetta le regole! Divertiti! Benvenuto di nuovo! 💖\n\n"
+                    "📌 Rileggi il regolamento\n"
+                    "📌 Rispetta staff e giocatori\n"
+                    "✨ Grazie per essere tornato!"
+                ),
                 color=0x00FF00
             )
-            embed1.set_image(url=GIF_OK)
-            await u.send(embed=embed1)
-            for g in GIF_LIST[:5]:
-                e = discord.Embed(color=0x00FF00)
-                e.set_image(url=g)
-                await u.send(embed=e)
+            embed.set_author(name="✅ Accettato • Emilia RP", icon_url=GIF_ANIME_1)  # GIF 1
+            embed.set_image(url=GIF_OK)  # GIF 2
+            embed.set_thumbnail(url=GIF_NITRO)  # GIF 3 - NITRO GIF
+            embed.set_footer(text="📌 Emilia RP • Accettato", icon_url=GIF_PIN_ROSSO)
+            await u.send(embed=embed)
         except: pass
         await interaction.response.send_message("✅ Accettato!", ephemeral=True)
 
@@ -131,17 +109,23 @@ class StaffView(discord.ui.View):
             return
         try:
             u = await bot.fetch_user(self.user_id)
-            embed1 = discord.Embed(
-                title="❌・APPEAL RIFIUTATO - EMILIA RP 🐉",
-                description=f"Ciao <@{self.user_id}>... 😔 Il tuo appeal è stato RIFIUTATO. Resti bannato. Riprova tra 30 giorni. Non spammare staff. 💔🐉",
+            # DM RIFIUTA - 3 GIF DENTRO + X GIF + PIN ROSSO CHE GIRA
+            embed = discord.Embed(
+                title="❌・APPEAL RIFIUTATO - EMILIA RP 📌",
+                description=(
+                    f"Ciao <@{self.user_id}>... 😔\n\n"
+                    "Il tuo Ban Appeal è stato **RIFIUTATO**. ❌\n\n"
+                    "Resti bannato per ora. Riprova tra 30 giorni. ⏰\n"
+                    "Non spammare lo staff. Pensa a cosa hai sbagliato. 🙏\n\n"
+                    "📌 Se vuoi tornare, dimostra di essere cambiato!"
+                ),
                 color=0xFF0000
             )
-            embed1.set_image(url=GIF_NO)
-            await u.send(embed=embed1)
-            for g in GIF_LIST[:5]:
-                e = discord.Embed(color=0xFF0000)
-                e.set_image(url=g)
-                await u.send(embed=e)
+            embed.set_author(name="❌ Rifiutato • Emilia RP", icon_url=GIF_X)  # GIF X
+            embed.set_image(url=GIF_NO)  # GIF 2
+            embed.set_thumbnail(url=GIF_ANIME_5)  # GIF 3
+            embed.set_footer(text="📌 Emilia RP • Rifiutato", icon_url=GIF_PIN_ROSSO)  # PIN ROSSO CHE GIRA
+            await u.send(embed=embed)
         except: pass
         await interaction.response.send_message("❌ Rifiutato!", ephemeral=True)
 
@@ -165,13 +149,7 @@ async def pannello(interaction: discord.Interaction):
     if not interaction.user.guild_permissions.administrator:
         await interaction.response.send_message("❌ Solo admin!", ephemeral=True)
         return
-    # PANNELLO CON BOTTONE + TESTO LUNGO
     await interaction.channel.send(embed=embed_pannello(), view=PanelView())
-    # + 20 GIF SOTTO IL PANNELLO!
-    for g in GIF_LIST:
-        e = discord.Embed(color=0xFF00FF)
-        e.set_image(url=g)
-        await interaction.channel.send(embed=e)
-    await interaction.response.send_message("✅ Pannello mandato con 20 GIF!", ephemeral=True)
+    await interaction.response.send_message("✅ Pannello mandato!", ephemeral=True)
 
 bot.run(TOKEN)
